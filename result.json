@@ -1,0 +1,51 @@
+{
+    "deal_counts": {
+        "by_property_type": {
+            "Apartment": 8,
+            "House": 6,
+            "Office": 5,
+            "Commercial": 6
+        },
+        "by_status": {
+            "Active": 8,
+            "Completed": 15,
+            "Terminated": 2
+        },
+        "by_property_type_and_status": {
+            "Apartment": {
+                "Active": 4,
+                "Completed": 4,
+                "Terminated": 0
+            },
+            "House": {
+                "Active": 1,
+                "Completed": 4,
+                "Terminated": 1
+            },
+            "Office": {
+                "Active": 2,
+                "Completed": 3,
+                "Terminated": 0
+            },
+            "Commercial": {
+                "Active": 1,
+                "Completed": 4,
+                "Terminated": 1
+            }
+        }
+    },
+    "top_sale_agent": {
+        "agent_name": "Marty",
+        "total_sales_amount": 1500000.0
+    },
+    "top_rental_client": {
+        "client_name": "Vince",
+        "total_rental_spent": 54000.0
+    },
+    "average_price_per_sqm_by_property_type": {
+        "Apartment": 5416.67,
+        "House": 2312.87,
+        "Office": null,
+        "Commercial": 4800.0
+    }
+}
